@@ -1,5 +1,5 @@
 {
-    "update_time": "2026-12-03 21:01:31",
+    "update_time": "2026-12-05 03:31:44",
     "last_trading_date": "2026-12-03",
     "price_data": {
         "current_price": 99.2,
@@ -25,14 +25,14 @@
         "TW_Tech_Divergence": false
     },
     "raw_indicators": {
-        "us10y": 5.076,
+        "us10y": 5.02,
         "us3m": 4.215,
-        "sp500_bias": 0.53,
-        "ndx_rsi": 48.7,
+        "sp500_bias": -0.81,
+        "ndx_rsi": 44.74,
         "twii_close": 42043.09,
         "twii_20ma": 40521.55,
         "twii_volatility": 69.1,
-        "twii_vol_ratio": 0.0,
+        "twii_vol_ratio": 0.84,
         "twii_is_down": false
     }
 }
