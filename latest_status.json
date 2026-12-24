@@ -1,13 +1,13 @@
 {
-    "update_time": "2026-12-24 01:41:13",
-    "last_trading_date": "2026-12-22",
+    "update_time": "2026-12-25 01:30:05",
+    "last_trading_date": "2026-12-23",
     "price_data": {
-        "current_price": 90.45,
-        "ma20": 91.93,
+        "current_price": 87.05,
+        "ma20": 91.5,
         "high_water_mark": 116.5,
-        "drawdown_pct": 22.36
+        "drawdown_pct": 25.28
     },
-    "risk_score": 20,
+    "risk_score": 40,
     "locks": {
         "env_risk": false,
         "trend_broken": true,
@@ -22,17 +22,17 @@
         "TW_Margin_Overheat": false,
         "US_Speculative_Crash": false,
         "US_Valuation_Bubble": false,
-        "TW_Tech_Divergence": false
+        "TW_Tech_Divergence": true
     },
     "raw_indicators": {
-        "us10y": 5.026,
-        "us3m": 4.338,
-        "sp500_bias": -0.55,
-        "ndx_rsi": 55.22,
-        "twii_close": 39520.69,
-        "twii_20ma": 39105.44,
-        "twii_volatility": 41.92,
-        "twii_vol_ratio": 1.1,
-        "twii_is_down": false
+        "us10y": 5.032,
+        "us3m": 4.332,
+        "sp500_bias": 0.58,
+        "ndx_rsi": 57.92,
+        "twii_close": 37271.13,
+        "twii_20ma": 38986.48,
+        "twii_volatility": 47.03,
+        "twii_vol_ratio": 1.05,
+        "twii_is_down": true
     }
 }
