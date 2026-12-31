@@ -1,16 +1,16 @@
 {
-    "update_time": "2026-12-31 07:07:29",
-    "last_trading_date": "2026-12-29",
+    "update_time": "2027-01-01 02:20:07",
+    "last_trading_date": "2026-12-30",
     "price_data": {
-        "current_price": 90.8,
-        "ma20": 90.98,
+        "current_price": 91.5,
+        "ma20": 90.66,
         "high_water_mark": 116.5,
-        "drawdown_pct": 22.06
+        "drawdown_pct": 21.46
     },
     "risk_score": 20,
     "locks": {
         "env_risk": false,
-        "trend_broken": true,
+        "trend_broken": false,
         "damage_taken": true
     },
     "decision": "👀 價格走勢轉弱：已經跌破重要支撐，先停看聽，不要急著伸手接刀。",
@@ -25,14 +25,14 @@
         "TW_Tech_Divergence": false
     },
     "raw_indicators": {
-        "us10y": 5.056,
-        "us3m": 4.303,
-        "sp500_bias": -0.95,
-        "ndx_rsi": 52.06,
-        "twii_close": 38774.44,
-        "twii_20ma": 38741.75,
-        "twii_volatility": 40.56,
-        "twii_vol_ratio": 0.76,
+        "us10y": 5.189,
+        "us3m": 4.307,
+        "sp500_bias": -2.4,
+        "ndx_rsi": 47.27,
+        "twii_close": 39075.91,
+        "twii_20ma": 38618.54,
+        "twii_volatility": 36.97,
+        "twii_vol_ratio": 0.71,
         "twii_is_down": false
     }
 }
